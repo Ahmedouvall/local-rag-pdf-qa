@@ -1,0 +1,11 @@
+venv/
+chroma_db/
+__pycache__/
+*.pyc
+.DS_Store
+extracted_text.txt
+pdf_text_cache.json
+eval_log_old*.csv
+.idea/
+.idea/
+Prüfungstermine.pdf

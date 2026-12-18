@@ -1,0 +1,19 @@
+question,keywords,expected_answer,kind
+When did the online registration procedure start in the Studienportal?,16.11.2026|16. November,16.11.2026,fact
+What is the deadline for registering for oral exams and written exams?,14;tage|days,No later than 14 days before the exam,fact
+What is the deadline for withdrawing from an exam without giving reasons?,1;woche|week,No later than 1 week before the exam,fact
+What are the five regular time slots listed in the document?,08:00;11:00;14:00;17:00;20:00,08:00-10:30 morgens, 11:00-13:30 mittags, 14:00-16:30 nachmittags, 17:00-19:30 abends, 20:00-22:00 Ausweichslot,fact
+Who is the contact person for parallel participation requests?,veronika.lenk|veronika lenk,veronika.lenk@tu-clausthal.de,fact
+When is the first exam period (1. Klausurzeitraum)?,08.02.2027;12.02.2027,08.02.2027 - 12.02.2027,fact
+When is the second exam period (2. Klausurzeitraum)?,13.02.2027;31.03.2027,13.02.2027 - 31.03.2027,fact
+When is the exam for Mobile Business and how long is it?,26.01.2027;90,Tuesday 26.01.2027, 90 minutes,fact
+Who is the examiner for Grundlagen der Künstlichen Intelligenz?,bartelt,Bartelt,fact
+When is the Applied Deep Learning exam and who is the examiner?,09.03.2027;wittek,09.03.2027 at 11:00, 90 min, Wittek,fact
+How long is the Informatik I / Projektmanagement exam on 30.03.2027?,120,120 minutes,fact
+Which exam is moved (vorgezogen) from 24.03.2027 to 25.02.2027?,mensch;maschine;interaktion,Mensch Maschine Interaktion (Kunze, K. S.),fact
+When is the Softwaretechnik (1) exam offered?,nicht angeboten|not offered,It is not offered (wird nicht angeboten),fact
+When are the IT maintenance windows (RZ IT-Wartungsarbeiten) on Wednesdays?,06:00;10:00,Wednesdays from 06:00 to 10:00 Uhr,fact
+By what date should requests for exams on request (Prüfungen nur auf Anfrage) be submitted?,31.01.2027,31.01.2027,fact
+What is the room number for the Applied Deep Learning exam?,nicht|not|cannot|could not|find|weiß|keine|no,Not in the document,absent
+What is the capital of France?,nicht|not|cannot|could not|find|weiß|keine|no,Not in the document,absent
+How much is the semester fee (Semesterbeitrag) for WS 26/27?,nicht|not|cannot|could not|find|weiß|keine|no,Not in the document,absent

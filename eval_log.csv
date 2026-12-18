@@ -1,0 +1,6 @@
+date,model,top_k,chunk_size,chunk_overlap,search_mode,correct,total,reading_found,search_found,fact_total,avg_seconds
+2026-12-18 19:29,qwen2.5:7b,6,800,150,hybrid,5,13,9,4,10,9.9
+2026-12-18 19:33,qwen2.5:7b,6,800,150,dense,4,13,9,3,10,9.1
+2026-12-18 19:38,qwen2.5:7b,6,800,150,hybrid,5,13,9,4,10,1.2
+2026-12-18 19:45,qwen2.5:7b,6,800,150,hybrid,5,13,9,4,10,9.8
+2026-12-18 23:17,qwen2.5:7b,6,800,150,hybrid,4,13,9,5,10,9.7

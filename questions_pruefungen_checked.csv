@@ -1,0 +1,14 @@
+question,keywords,expected_answer,kind
+Welche fünf regulären Zeitslots sind im Dokument aufgeführt?,08:00;11:00;14:00;17:00;20:00,"08:00-10:30, 11:00-13:30, 14:00-16:30, 17:00-19:30, 20:00-22:00",fact
+Wann ist der 1. Klausurzeitraum?,08.02.2027|8.2.2027|8 february|february 8|8. februar;12.02.2027|12.2.2027|12 february|february 12|12. februar,08.02.2027 - 12.02.2027,fact
+Wann ist der 2. Klausurzeitraum?,13.02.2027|13 february|february 13|13. februar;31.03.2027|31 march|march 31|31. märz,13.02.2027 - 31.03.2027,fact
+Wer ist der Prüfende für Grundlagen der Künstlichen Intelligenz?,bartelt,Bartelt,fact
+Wann ist die Klausur Applied Deep Learning und wer ist der Prüfende?,09.03.2027|9.3.2027|9 march|march 9|9. märz;wittek,"09.03.2027 um 11:00 Uhr, Wittek",fact
+Wie lange dauert die Klausur Informatik I / Projektmanagement am 30.03.2027?,120,120 Minuten,fact
+Welche Prüfung wurde vom 24.03.2027 auf den 25.02.2027 vorgezogen?,mensch;maschine;interaktion,"Mensch-Maschine-Interaktion (Kunze, K. S.)",fact
+Wann sind die RZ IT-Wartungsarbeiten am Mittwoch?,06:00|6:00|6 am;10:00|10 am,Mittwoch 06:00 bis 10:00 Uhr,fact
+Wann ist die Klausur Advanced Cyber-Physical Systems?,23.02.2027|23.2.2027|23 february|february 23|23. februar,"Dienstag 23.02.2027, mittags, 90 Minuten (Keszöcze)",fact
+Wann ist die Klausur Datenbanken II?,01.03.2027|1.3.2027|1 march|march 1|1. märz,"Montag 01.03.2027, morgens, 90 Minuten (Hartmann, S.)",fact
+In welchem Raum findet die Klausur Applied Deep Learning statt?,could not find|cannot find|not in the document|not mentioned|does not mention|does not say|not specified|no information|nicht im dokument|keine angabe,Nicht im Dokument (nur Präsenz),absent
+Was ist die Hauptstadt von Frankreich?,could not find|cannot find|not in the document|not mentioned|does not mention|does not say|not specified|no information|nicht im dokument|keine angabe,Nicht im Dokument,absent
+Wie hoch ist der Semesterbeitrag für das WS 26/27?,could not find|cannot find|not in the document|not mentioned|does not mention|does not say|not specified|no information|nicht im dokument|keine angabe,Nicht im Dokument,absent

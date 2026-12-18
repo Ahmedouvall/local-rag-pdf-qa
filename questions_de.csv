@@ -1,0 +1,19 @@
+question,keywords,expected_answer,kind
+Wann startet das Online-Anmeldeverfahren im Studienportal?,16.11.2026|16. November,16.11.2026,fact
+Wie lautet die Anmeldefrist für mündliche Prüfungen und Klausuren?,14;tage|days,bis spätestens 14 Tage vor der Prüfung,fact
+Wie lautet die Abmeldefrist ohne Angabe von Gründen?,1;woche|week,bis spätestens 1 Woche vor der Prüfung,fact
+Welche fünf regulären Zeitslots sind im Dokument aufgeführt?,08:00;11:00;14:00;17:00;20:00,08:00-10:30, 11:00-13:30, 14:00-16:30, 17:00-19:30, 20:00-22:00,fact
+Wer ist die Ansprechperson für Anträge auf parallele Teilnahme?,veronika.lenk|veronika lenk,veronika.lenk@tu-clausthal.de,fact
+Wann ist der 1. Klausurzeitraum?,08.02.2027;12.02.2027,08.02.2027 - 12.02.2027,fact
+Wann ist der 2. Klausurzeitraum?,13.02.2027;31.03.2027,13.02.2027 - 31.03.2027,fact
+Wann findet die Klausur Mobile Business statt und wie lange dauert sie?,26.01.2027;90,Dienstag 26.01.2027, 90 Minuten,fact
+Wer ist der Prüfende für Grundlagen der Künstlichen Intelligenz?,bartelt,Bartelt,fact
+Wann ist die Klausur Applied Deep Learning und wer ist der Prüfende?,09.03.2027;wittek,09.03.2027 um 11:00 Uhr, Wittek,fact
+Wie lange dauert die Klausur Informatik I / Projektmanagement am 30.03.2027?,120,120 Minuten,fact
+Welche Prüfung wurde vom 24.03.2027 auf den 25.02.2027 vorgezogen?,mensch;maschine;interaktion,Mensch Maschine Interaktion (Kunze, K. S.),fact
+Wann wird die Prüfung Softwaretechnik (1) angeboten?,nicht angeboten|not offered,wird nicht angeboten,fact
+Wann sind die RZ IT-Wartungsarbeiten am Mittwoch?,06:00;10:00,Mittwoch 06:00 bis 10:00 Uhr,fact
+Bis zu welchem Datum sollten Anfragen für Prüfungen nur auf Anfrage gestellt werden?,31.01.2027,31.01.2027,fact
+In welchem Raum findet die Klausur Applied Deep Learning statt?,nicht|not|cannot|could not|find|weiß|keine|no,Nicht im Dokument,absent
+Was ist die Hauptstadt von Frankreich?,nicht|not|cannot|could not|find|weiß|keine|no,Nicht im Dokument,absent
+Wie hoch ist der Semesterbeitrag für das WS 26/27?,nicht|not|cannot|could not|find|weiß|keine|no,Nicht im Dokument,absent
